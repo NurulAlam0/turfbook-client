@@ -16,7 +16,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <AuthProvider>
           <Navbar />
           <main className="max-w-6xl mx-auto px-4 py-6">{children}</main>
-          <footer className="bg-slate-900 text-slate-300 mt-12">
+          <footer className="bg-emerald-900 text-emerald-100 mt-12">
             <div className="max-w-6xl mx-auto px-4 py-10 grid gap-8 sm:grid-cols-3">
               <div>
                 <p className="text-white font-bold text-lg">TurfBook BD</p>
@@ -43,8 +43,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 </ul>
               </div>
             </div>
-            <div className="border-t border-slate-700">
-              <p className="max-w-6xl mx-auto px-4 py-4 text-center text-sm text-slate-400">
+            <div className="border-t border-emerald-700">
+              <p className="max-w-6xl mx-auto px-4 py-4 text-center text-sm text-emerald-200">
                 © {new Date().getFullYear()} TurfBook BD — built with Next.js, Express &amp; MongoDB
               </p>
             </div>
