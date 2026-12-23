@@ -3,7 +3,7 @@
 Frontend for **TurfBook BD**, an hourly football turf booking platform for Chattogram & Dhaka. Browse turfs, pick a date and hour, pay online, and track your booking — while turf owners manage their grounds and an admin oversees everything.
 
 - **Live site:** https://turfbook-client-self.vercel.app
-- **Live API:** deployed on Vercel (serverless Express)
+- **Live API:** https://turfbook-server-theta.vercel.app
 - **Server repo:** https://github.com/NurulAlam0/turfbook-server
 
 ## Roles & dashboards
