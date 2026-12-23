@@ -11,7 +11,9 @@ export default function Navbar() {
       <div className="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
         <Link href="/" className="font-extrabold text-xl">⚽ TurfBook <span className="text-emerald-300">BD</span></Link>
         <nav className="flex items-center gap-3 text-sm">
-          <Link href="/" className="hover:text-emerald-200">Turfs</Link>
+          <Link href="/" className="hover:text-emerald-200">Home</Link>
+          <Link href="/#turfs" className="hover:text-emerald-200">Turfs</Link>
+          <Link href="/about" className="hover:text-emerald-200">About</Link>
           {user ? (
             <>
               <Link href={dashboardPath(user.role)} className="hover:text-emerald-200">Dashboard</Link>

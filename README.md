@@ -42,7 +42,7 @@ npm run build                # production build check
 
 ## Environment variables
 
-See `.env.example`: `NEXT_PUBLIC_API_URL` (e.g. `https://turfbook-server.onrender.com/api`), `NEXT_PUBLIC_GOOGLE_CLIENT_ID`.
+See `.env.example`: `NEXT_PUBLIC_API_URL` (e.g. `https://turfbook-server-theta.vercel.app/api`), `NEXT_PUBLIC_GOOGLE_CLIENT_ID`.
 
 > If `NEXT_PUBLIC_GOOGLE_CLIENT_ID` is empty, the login/register pages show a clear note instead of a broken Google button. Set it (and the same value on the server) to enable Google login.
 
@@ -52,4 +52,4 @@ Password for all: `TurfBook@123` — Admin `admin@turfbook.bd` · Owner `owner@t
 
 ## Deploy (Vercel)
 
-Import the repo, set the two env vars above (API URL = your Render server URL + `/api`), deploy. Then set the server's `CLIENT_URL` to this Vercel URL and redeploy the server so CORS + cookies work.
+Import the repo, set the two env vars above (API URL = your Vercel server URL + `/api`), deploy. Then set the server's `CLIENT_URL` to this Vercel URL and redeploy the server so CORS + cookies work.

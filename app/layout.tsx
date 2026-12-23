@@ -28,7 +28,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <div>
                 <p className="text-white font-semibold">Explore</p>
                 <ul className="text-sm mt-2 space-y-1">
-                  <li><Link href="/" className="hover:text-white">Browse turfs</Link></li>
+                  <li><Link href="/" className="hover:text-white">Home</Link></li>
+                  <li><Link href="/#turfs" className="hover:text-white">Browse turfs</Link></li>
+                  <li><Link href="/about" className="hover:text-white">About</Link></li>
                   <li><Link href="/login" className="hover:text-white">Login</Link></li>
                   <li><Link href="/register" className="hover:text-white">Create account</Link></li>
                   <li><Link href="/dashboard" className="hover:text-white">My dashboard</Link></li>
