@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.input {
+  @apply w-full border rounded-xl px-3 py-2 bg-white focus:outline-none focus:ring-2 focus:ring-emerald-500;
+}
+.btn {
+  @apply bg-emerald-700 text-white px-4 py-2 rounded-xl font-medium hover:bg-emerald-800 disabled:opacity-50;
+}
+.btn-ghost {
+  @apply border px-3 py-1.5 rounded-lg text-sm hover:bg-slate-100 disabled:opacity-50;
+}
